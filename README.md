@@ -101,6 +101,12 @@ src/
   rev_ai/ai.ts
 ```
 
+## Run
+
+```bash
+npm run start
+```
+
 ## 许可证
 
 MIT — 在代码的世界里，没有隐私，没有黑盒。
